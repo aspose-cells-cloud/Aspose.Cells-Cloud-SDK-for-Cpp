@@ -1,0 +1,1405 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\cells.cloud-sdk-cpp-dev\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AsposeCellsCloudClient.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Configuration.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AboveAverage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AbstractCalculationEngine.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AbstractCalculationMonitor.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AddTextOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AggregateResultByColor.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AggregateResultByColorResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AnalyzeExcelRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AnalyzedColumnDescription.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AnalyzedResult.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AnalyzedTableDescription.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AppliedOperate.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AppliedStep.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ArcShape.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ArcShapeResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Area.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AutoFilter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AutoFilterResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AutoFitterOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AutoShape.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AutoShapeResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AutoShapes.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AutoShapesResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Axis.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\AxisResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\BaseOperateOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\BatchConvertRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\BatchLockRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\BatchProtectRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\BatchSplitRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Border.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\BorderResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\BrokenLink.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\BrokenLinksResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Button.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ButtonResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CalculateFormulaResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CalculationOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Cell.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellArea.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellValue.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Cells.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsCloudFileInfo.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsCloudFileInfoResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsCloudPublicKey.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsCloudPublicKeyResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsCloudResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsColor.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsDocumentProperties.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsDocumentPropertiesResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsDocumentProperty.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsDocumentPropertyResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsDrawing.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsDrawingResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsObjectOperateTaskParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CellsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CharacterCountOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Chart.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartArea.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartAreaResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartDataTable.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartDataTableResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartFrame.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartGlobalizationSettings.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartOperateParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartPoint.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartPointResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartPoints.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartPointsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartShape.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Charts.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ChartsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CheckBox.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CheckBoxResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CheckExternalReferenceOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CheckFormulaErrorOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CheckedExternalReferenceResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CheckedFormulaErrorsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Color.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ColorFilter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ColorFilterRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ColorScale.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Column.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ColumnResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Columns.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ColumnsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CombinationSourceData.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ComboBox.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ComboBoxResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Comment.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CommentResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CommentShape.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CommentShapeResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Comments.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CommentsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ConditionalFormatting.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ConditionalFormattingIcon.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ConditionalFormattingResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ConditionalFormattingValue.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ConditionalFormattings.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ConditionalFormattingsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ConvertParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ConvertTaskParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ConvertTextOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ConvertWorkbookOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ConvertWorksheetOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ConvertWorksheetTaskParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CopyOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CreatePivotTableRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CriteriaMultipleFilter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CustomFilter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CustomParserConfig.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataBar.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataBarBorder.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\model\DataCleansing.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataCleansingRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataColumnFillValue.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataDeduplicationRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataFill.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataFillRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataFillValue.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataItem.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataLabels.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataLabelsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataOutputLocation.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataQuery.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataSorter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataSorterKey.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\model\DataSource.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataTransformationRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DateTimeGroupItem.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DbfSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DeduplicationRegion.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DeleteIncompleteRowsRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DifSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DigitalSignature.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DiscUsage.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DiscoverChart.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DiscoverPivotTable.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DisplayUnitLabel.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DisplayUnitLabelResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DocxSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DropBars.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DropBarsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DynamicFilter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\EbookSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Error.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ErrorBar.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ErrorBarResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ErrorDetails.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ExcelDataStatistics.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ExtractTextOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FileInfo.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FileSource.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FileVersion.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FileVersions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FilesList.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FilesResult.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FilesUploadResult.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FillFormat.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FillFormatResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FilterColumn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FindResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Floor.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FloorResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Font.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FontSetting.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Form.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FormResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FormatCondition.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Forms.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FormsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FormulaCalculateResultResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FormulaFormatCondition.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\FormulaSettings.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\GlobalizationSettings.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\GoogleDriveStorageFile.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\GradientFill.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\GradientFillStop.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\GroupBox.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\GroupBoxResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\GroupShape.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\HorizontalPageBreak.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\HorizontalPageBreakResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\HorizontalPageBreaks.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\HorizontalPageBreaksResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\HtmlSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Hyperlink.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\HyperlinkResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Hyperlinks.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\HyperlinksResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\IconFilter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\IconSet.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ImageOrPrintOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ImageSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Import2DimensionDoubleArrayOption.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Import2DimensionIntArrayOption.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Import2DimensionStringArrayOption.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ImportBatchDataOption.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ImportCSVDataOption.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ImportDataTaskParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ImportDoubleArrayOption.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ImportIntArrayOption.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ImportJsonRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ImportOption.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ImportPictureOption.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ImportPosition.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ImportStringArrayOption.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ImportXMLRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\JsonSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Label.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LabelResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Legend.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LegendEntries.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LegendEntriesResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LegendEntry.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LegendEntryResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LegendResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Line.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LineFormat.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LineResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LineShape.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LineShapeResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Link.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LinkElement.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ListBox.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ListBoxResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ListColumn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ListObject.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ListObjectOperateParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ListObjectResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ListObjects.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ListObjectsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LoadData.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LoadOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\LoadTo.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\MHtmlSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\MarkdownSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Marker.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\MatchConditionRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\MergeQueries.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\MergeTableOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\MergedCell.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\MergedCellResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\MergedCells.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\MergedCellsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\MultipleFilter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\MultipleFilters.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Name.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\NameResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Names.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\NamesResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\NegativeBarFormat.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ObjectExist.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ObjectExistsExtensions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\OdsSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\OleObject.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\OleObjectResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\OleObjects.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\OleObjectsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\OoxmlSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\OperateObject.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\OperateObjectPosition.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\OperateParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Oval.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\OvalResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PageBreakOperateParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PageSection.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PageSectionsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PageSetup.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PageSetupOperateParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PageSetupResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PaginatedSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PasswordRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PasteOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PatternFill.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PclSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PdfSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PdfSecurityOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PicFormatOption.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Picture.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PictureResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Pictures.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PicturesResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotColumn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotField.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotFieldResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotFilter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotFilterResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotFiltersResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotGlobalizationSettings.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotItem.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotTable.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotTableFieldRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotTableOperateParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotTableResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotTables.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PivotTablesResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PlotArea.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PlotAreaResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\PptxSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ProtectSheetParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ProtectWorkbookRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Protection.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RadioButton.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RadioButtonResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Range.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RangeConvertRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RangeCopyRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RangeResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RangeSetOutlineBorderRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RangeSetStyleRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RangeSortRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RangeValueResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Ranges.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RangesResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RectangleShape.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RectangleShapeResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RemoveCharactersByCharacter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RemoveCharactersByPosition.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RemoveCharactersOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RemoveDuplicatesOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RenderingFont.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RenderingWatermark.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ResultDestination.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Row.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RowResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Rows.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\RowsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SaveFilesToCloudResult.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SaveFilesToCloudResultResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SaveOptionsData.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SaveResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SaveResult.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SaveResultTaskParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ScopeItem.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ScopeOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ScrollBar.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ScrollBarResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SearchResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Series.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SeriesItems.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SeriesResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SeriesesResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ShadowEffect.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Shape.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ShapeOperateParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ShapeResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Shapes.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ShapesResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SingleValue.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SingleValueResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SmartMarkerTaskParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SolidFill.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SortKey.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Sparkline.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SparklineGroup.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SparklineGroupResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SparklineGroups.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SparklineGroupsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SpecifyCellsObject.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SpecifyWordsCountOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Spinner.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SpinnerResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SplitResult.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SplitResultResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SplitTextOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SplitWorkbookTaskParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SpreadsheetML2003SaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SpreadsheetTemplate.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SqlScriptSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\StorageExist.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\StorageFile.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Style.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\StyleFormatCondition.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\StyleResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Styles.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\StylesResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\SvgSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TablePositionInfo.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TableTotalRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TaskData.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TaskDescription.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TaskParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TaskResultParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TaskRunResult.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TaskRunResultResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TextBox.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TextBoxResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TextFormatCondition.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TextItem.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TextItemResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TextItems.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TextItemsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TextOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TextWaterMarkerRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TextureFill.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ThemeColor.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TickLabels.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TickLabelsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TilePicOption.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TimePeriodFormatCondition.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Title.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TitleResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Top10.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Top10Filter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Trendline.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TrendlineResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Trendlines.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TrendlinesResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TrimContentOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\TxtSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\UnpivotColumn.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Validation.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ValidationResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Validations.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\ValidationsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\VerticalPageBreak.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\VerticalPageBreakResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\VerticalPageBreaks.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\VerticalPageBreaksResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Walls.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WallsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WordCaseOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WordsCountOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Workbook.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorkbookEncryptionRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorkbookOperateParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorkbookProtectionRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorkbookReplaceResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorkbookResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorkbookSettings.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorkbookSettingsOperateParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorkbookSettingsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorkbooksResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Worksheet.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorksheetDataStatistics.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorksheetMovingRequest.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorksheetOperateParameter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorksheetReplaceResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorksheetResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Worksheets.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorksheetsResponse.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WriteProtection.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\XlsSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\XlsbSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\XmlDataBinding.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\XmlMap.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\XmlSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\XpsSaveOptions.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Converter.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\feature\DataCleansing.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\DataProcessing.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\feature\Datasource.cpp.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Editor.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Feature.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Reporting.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\Searcher.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\WorkbookRef.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\sdk-build\src\asposecellscloud_objects.dir\$(Configuration)\CurlHttpClient.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Object Libraries">
+      <UniqueIdentifier>{13CD260A-AC54-3469-8B17-283350A55E21}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

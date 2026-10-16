@@ -47,3 +47,17 @@ servercreds.json
 *result.xml
 test_data/source/roywang.pfx
 
+# The samples' output. The `out/*` above is anchored to the repository root, so
+# it does not cover examples/out/<sample>/, which every sample writes into.
+examples/out/
+build_*
+testdata/
+TestingData/
+test-reports/
+docs/
+tests/
+integrationtests/
+nuget/
+pack.py
+run_integration_tests.ps1
+scripts/

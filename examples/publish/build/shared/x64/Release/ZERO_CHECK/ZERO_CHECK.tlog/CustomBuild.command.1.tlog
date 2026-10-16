@@ -1,0 +1,10 @@
+^D:\CELLS.CLOUD-SDK-CPP-DEV\EXAMPLES\PUBLISH\BUILD\SHARED\CMAKEFILES\CF325419A66029029983486401F5B005\GENERATE.STAMP.RULE
+setlocal
+C:\CMake\bin\cmake.exe -SD:/cells.cloud-sdk-cpp-dev/examples/publish -BD:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/AsposeCellsCloudPublishExample.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

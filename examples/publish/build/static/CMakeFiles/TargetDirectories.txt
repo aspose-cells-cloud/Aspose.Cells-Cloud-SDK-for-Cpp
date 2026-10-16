@@ -1,0 +1,3 @@
+D:/cells.cloud-sdk-cpp-dev/examples/publish/build/static/CMakeFiles/publish_example.dir
+D:/cells.cloud-sdk-cpp-dev/examples/publish/build/static/CMakeFiles/ALL_BUILD.dir
+D:/cells.cloud-sdk-cpp-dev/examples/publish/build/static/CMakeFiles/ZERO_CHECK.dir

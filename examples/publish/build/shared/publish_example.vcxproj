@@ -1,0 +1,389 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{32E82C4F-B5B8-3945-9F92-7735437A0A32}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>publish_example</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">publish_example.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">publish_example</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">publish_example.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">publish_example</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">publish_example.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">publish_example</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">publish_example.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">publish_example</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/cells.cloud-sdk-cpp-dev/examples/publish/build/prefix/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <ConformanceMode>true</ConformanceMode>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_CRT_SECURE_NO_WARNINGS;ASPOSECELLS_USE_CURL;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;ASPOSECELLS_USE_CURL;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>Copying runtime DLLs next to publish_example</Message>
+      <Command>setlocal
+C:\CMake\bin\cmake.exe -E copy_if_different D:/cells.cloud-sdk-cpp-dev/examples/publish/build/prefix/bin/asposecellscloud_dll.dll D:/vcpkg/installed/x64-windows/debug/bin/libcurl-d.dll D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\asposecellscloud_dll.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/Debug/publish_example.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/Debug/publish_example.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/cells.cloud-sdk-cpp-dev/examples/publish/build/prefix/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ConformanceMode>true</ConformanceMode>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;ASPOSECELLS_USE_CURL;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;ASPOSECELLS_USE_CURL;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>Copying runtime DLLs next to publish_example</Message>
+      <Command>setlocal
+C:\CMake\bin\cmake.exe -E copy_if_different D:/cells.cloud-sdk-cpp-dev/examples/publish/build/prefix/bin/asposecellscloud_dll.dll D:/vcpkg/installed/x64-windows/bin/libcurl.dll D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/Release
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\asposecellscloud_dll.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/Release/publish_example.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/Release/publish_example.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/cells.cloud-sdk-cpp-dev/examples/publish/build/prefix/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ConformanceMode>true</ConformanceMode>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;ASPOSECELLS_USE_CURL;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;ASPOSECELLS_USE_CURL;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>Copying runtime DLLs next to publish_example</Message>
+      <Command>setlocal
+C:\CMake\bin\cmake.exe -E copy_if_different D:/cells.cloud-sdk-cpp-dev/examples/publish/build/prefix/bin/asposecellscloud_dll.dll D:/vcpkg/installed/x64-windows/debug/bin/libcurl-d.dll D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/MinSizeRel
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\asposecellscloud_dll.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/MinSizeRel/publish_example.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/MinSizeRel/publish_example.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/cells.cloud-sdk-cpp-dev/examples/publish/build/prefix/include"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ConformanceMode>true</ConformanceMode>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;ASPOSECELLS_USE_CURL;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_CRT_SECURE_NO_WARNINGS;ASPOSECELLS_USE_CURL;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message>Copying runtime DLLs next to publish_example</Message>
+      <Command>setlocal
+C:\CMake\bin\cmake.exe -E copy_if_different D:/cells.cloud-sdk-cpp-dev/examples/publish/build/prefix/bin/asposecellscloud_dll.dll D:/vcpkg/installed/x64-windows/debug/bin/libcurl-d.dll D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/RelWithDebInfo
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\asposecellscloud_dll.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/RelWithDebInfo/publish_example.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/RelWithDebInfo/publish_example.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/cells.cloud-sdk-cpp-dev/examples/publish/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+C:\CMake\bin\cmake.exe -SD:/cells.cloud-sdk-cpp-dev/examples/publish -BD:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared --check-stamp-file D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\CMake\share\cmake-3.24\Modules\CMakeCXXInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeCommonLanguageInclude.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeFindDependencyMacro.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeGenericSystem.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeInitializeConfigs.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeLanguageInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeRCInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeSystemSpecificInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeSystemSpecificInitialize.cmake;C:\CMake\share\cmake-3.24\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\CMake\share\cmake-3.24\Modules\Compiler\MSVC-CXX.cmake;C:\CMake\share\cmake-3.24\Modules\Compiler\MSVC.cmake;C:\CMake\share\cmake-3.24\Modules\FindCURL.cmake;C:\CMake\share\cmake-3.24\Modules\FindPackageHandleStandardArgs.cmake;C:\CMake\share\cmake-3.24\Modules\FindPackageMessage.cmake;C:\CMake\share\cmake-3.24\Modules\FindZLIB.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\Windows-MSVC-CXX.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\Windows-MSVC.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\Windows.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\WindowsPaths.cmake;C:\CMake\share\cmake-3.24\Modules\SelectLibraryConfigurations.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudConfig.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudConfigVersion.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudTargets-release.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudTargets.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\3.24.1\CMakeCXXCompiler.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\3.24.1\CMakeRCCompiler.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\3.24.1\CMakeSystem.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLConfig.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLConfigVersion.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLTargets-debug.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLTargets-release.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLTargets.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/cells.cloud-sdk-cpp-dev/examples/publish/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+C:\CMake\bin\cmake.exe -SD:/cells.cloud-sdk-cpp-dev/examples/publish -BD:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared --check-stamp-file D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\CMake\share\cmake-3.24\Modules\CMakeCXXInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeCommonLanguageInclude.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeFindDependencyMacro.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeGenericSystem.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeInitializeConfigs.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeLanguageInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeRCInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeSystemSpecificInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeSystemSpecificInitialize.cmake;C:\CMake\share\cmake-3.24\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\CMake\share\cmake-3.24\Modules\Compiler\MSVC-CXX.cmake;C:\CMake\share\cmake-3.24\Modules\Compiler\MSVC.cmake;C:\CMake\share\cmake-3.24\Modules\FindCURL.cmake;C:\CMake\share\cmake-3.24\Modules\FindPackageHandleStandardArgs.cmake;C:\CMake\share\cmake-3.24\Modules\FindPackageMessage.cmake;C:\CMake\share\cmake-3.24\Modules\FindZLIB.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\Windows-MSVC-CXX.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\Windows-MSVC.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\Windows.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\WindowsPaths.cmake;C:\CMake\share\cmake-3.24\Modules\SelectLibraryConfigurations.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudConfig.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudConfigVersion.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudTargets-release.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudTargets.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\3.24.1\CMakeCXXCompiler.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\3.24.1\CMakeRCCompiler.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\3.24.1\CMakeSystem.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLConfig.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLConfigVersion.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLTargets-debug.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLTargets-release.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLTargets.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/cells.cloud-sdk-cpp-dev/examples/publish/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+C:\CMake\bin\cmake.exe -SD:/cells.cloud-sdk-cpp-dev/examples/publish -BD:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared --check-stamp-file D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\CMake\share\cmake-3.24\Modules\CMakeCXXInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeCommonLanguageInclude.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeFindDependencyMacro.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeGenericSystem.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeInitializeConfigs.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeLanguageInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeRCInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeSystemSpecificInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeSystemSpecificInitialize.cmake;C:\CMake\share\cmake-3.24\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\CMake\share\cmake-3.24\Modules\Compiler\MSVC-CXX.cmake;C:\CMake\share\cmake-3.24\Modules\Compiler\MSVC.cmake;C:\CMake\share\cmake-3.24\Modules\FindCURL.cmake;C:\CMake\share\cmake-3.24\Modules\FindPackageHandleStandardArgs.cmake;C:\CMake\share\cmake-3.24\Modules\FindPackageMessage.cmake;C:\CMake\share\cmake-3.24\Modules\FindZLIB.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\Windows-MSVC-CXX.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\Windows-MSVC.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\Windows.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\WindowsPaths.cmake;C:\CMake\share\cmake-3.24\Modules\SelectLibraryConfigurations.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudConfig.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudConfigVersion.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudTargets-release.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudTargets.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\3.24.1\CMakeCXXCompiler.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\3.24.1\CMakeRCCompiler.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\3.24.1\CMakeSystem.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLConfig.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLConfigVersion.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLTargets-debug.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLTargets-release.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLTargets.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/cells.cloud-sdk-cpp-dev/examples/publish/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+C:\CMake\bin\cmake.exe -SD:/cells.cloud-sdk-cpp-dev/examples/publish -BD:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared --check-stamp-file D:/cells.cloud-sdk-cpp-dev/examples/publish/build/shared/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\CMake\share\cmake-3.24\Modules\CMakeCXXInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeCommonLanguageInclude.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeFindDependencyMacro.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeGenericSystem.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeInitializeConfigs.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeLanguageInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeRCInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeSystemSpecificInformation.cmake;C:\CMake\share\cmake-3.24\Modules\CMakeSystemSpecificInitialize.cmake;C:\CMake\share\cmake-3.24\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\CMake\share\cmake-3.24\Modules\Compiler\MSVC-CXX.cmake;C:\CMake\share\cmake-3.24\Modules\Compiler\MSVC.cmake;C:\CMake\share\cmake-3.24\Modules\FindCURL.cmake;C:\CMake\share\cmake-3.24\Modules\FindPackageHandleStandardArgs.cmake;C:\CMake\share\cmake-3.24\Modules\FindPackageMessage.cmake;C:\CMake\share\cmake-3.24\Modules\FindZLIB.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\Windows-MSVC-CXX.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\Windows-MSVC.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\Windows.cmake;C:\CMake\share\cmake-3.24\Modules\Platform\WindowsPaths.cmake;C:\CMake\share\cmake-3.24\Modules\SelectLibraryConfigurations.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudConfig.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudConfigVersion.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudTargets-release.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\prefix\lib\cmake\AsposeCellsCloud\AsposeCellsCloudTargets.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\3.24.1\CMakeCXXCompiler.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\3.24.1\CMakeRCCompiler.cmake;D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\3.24.1\CMakeSystem.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLConfig.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLConfigVersion.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLTargets-debug.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLTargets-release.cmake;D:\vcpkg\installed\x64-windows\share\curl\CURLTargets.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\src\main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="D:\cells.cloud-sdk-cpp-dev\examples\publish\build\shared\ZERO_CHECK.vcxproj">
+      <Project>{5CE99673-F410-3F2A-A193-99389F463423}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

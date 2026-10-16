@@ -1,0 +1,1405 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\AsposeCellsCloudClient.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\Configuration.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AboveAverage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AbstractCalculationEngine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AbstractCalculationMonitor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AddTextOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AggregateResultByColor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AggregateResultByColorResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AnalyzeExcelRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AnalyzedColumnDescription.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AnalyzedResult.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AnalyzedTableDescription.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AppliedOperate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AppliedStep.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ArcShape.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ArcShapeResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Area.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AutoFilter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AutoFilterResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AutoFitterOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AutoShape.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AutoShapeResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AutoShapes.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AutoShapesResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Axis.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\AxisResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\BaseOperateOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\BatchConvertRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\BatchLockRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\BatchProtectRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\BatchSplitRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Border.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\BorderResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\BrokenLink.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\BrokenLinksResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Button.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ButtonResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CalculateFormulaResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CalculationOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Cell.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellArea.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellValue.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Cells.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsCloudFileInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsCloudFileInfoResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsCloudPublicKey.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsCloudPublicKeyResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsCloudResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsColor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsDocumentProperties.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsDocumentPropertiesResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsDocumentProperty.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsDocumentPropertyResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsDrawing.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsDrawingResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsObjectOperateTaskParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CellsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CharacterCountOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Chart.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartArea.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartAreaResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartDataTable.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartDataTableResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartFrame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartGlobalizationSettings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartOperateParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartPoint.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartPointResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartPoints.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartPointsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartShape.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Charts.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ChartsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CheckBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CheckBoxResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CheckExternalReferenceOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CheckFormulaErrorOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CheckedExternalReferenceResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CheckedFormulaErrorsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Color.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ColorFilter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ColorFilterRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ColorScale.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Column.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ColumnResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Columns.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ColumnsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CombinationSourceData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ComboBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ComboBoxResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Comment.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CommentResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CommentShape.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CommentShapeResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Comments.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CommentsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ConditionalFormatting.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ConditionalFormattingIcon.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ConditionalFormattingResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ConditionalFormattingValue.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ConditionalFormattings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ConditionalFormattingsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ConvertParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ConvertTaskParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ConvertTextOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ConvertWorkbookOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ConvertWorksheetOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ConvertWorksheetTaskParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CopyOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CreatePivotTableRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CriteriaMultipleFilter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CustomFilter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\CustomParserConfig.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataBarBorder.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataCleansing.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataCleansingRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataColumnFillValue.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataDeduplicationRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataFill.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataFillRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataFillValue.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataLabels.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataLabelsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataOutputLocation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataQuery.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataSorter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataSorterKey.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataSource.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DataTransformationRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DateTimeGroupItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DbfSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DeduplicationRegion.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DeleteIncompleteRowsRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DifSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DigitalSignature.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DiscUsage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DiscoverChart.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DiscoverPivotTable.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DisplayUnitLabel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DisplayUnitLabelResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DocxSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DropBars.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DropBarsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\DynamicFilter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\EbookSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Error.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ErrorBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ErrorBarResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ErrorDetails.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ExcelDataStatistics.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ExtractTextOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FileInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FileSource.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FileVersion.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FileVersions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FilesList.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FilesResult.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FilesUploadResult.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FillFormat.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FillFormatResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FilterColumn.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FindResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Floor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FloorResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Font.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FontSetting.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Form.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FormResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FormatCondition.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Forms.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FormsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FormulaCalculateResultResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FormulaFormatCondition.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\FormulaSettings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\GlobalizationSettings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\GoogleDriveStorageFile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\GradientFill.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\GradientFillStop.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\GroupBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\GroupBoxResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\GroupShape.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\HorizontalPageBreak.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\HorizontalPageBreakResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\HorizontalPageBreaks.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\HorizontalPageBreaksResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\HtmlSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Hyperlink.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\HyperlinkResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Hyperlinks.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\HyperlinksResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\IconFilter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\IconSet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ImageOrPrintOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ImageSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Import2DimensionDoubleArrayOption.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Import2DimensionIntArrayOption.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Import2DimensionStringArrayOption.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ImportBatchDataOption.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ImportCSVDataOption.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ImportDataTaskParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ImportDoubleArrayOption.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ImportIntArrayOption.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ImportJsonRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ImportOption.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ImportPictureOption.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ImportPosition.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ImportStringArrayOption.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ImportXMLRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\JsonSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Label.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LabelResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Legend.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LegendEntries.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LegendEntriesResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LegendEntry.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LegendEntryResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LegendResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Line.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LineFormat.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LineResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LineShape.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LineShapeResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Link.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LinkElement.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ListBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ListBoxResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ListColumn.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ListObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ListObjectOperateParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ListObjectResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ListObjects.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ListObjectsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LoadData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LoadOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\LoadTo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\MHtmlSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\MarkdownSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Marker.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\MatchConditionRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\MergeQueries.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\MergeTableOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\MergedCell.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\MergedCellResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\MergedCells.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\MergedCellsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\MultipleFilter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\MultipleFilters.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Name.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\NameResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Names.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\NamesResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\NegativeBarFormat.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ObjectExist.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ObjectExistsExtensions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\OdsSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\OleObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\OleObjectResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\OleObjects.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\OleObjectsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\OoxmlSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\OperateObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\OperateObjectPosition.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\OperateParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Oval.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\OvalResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PageBreakOperateParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PageSection.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PageSectionsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PageSetup.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PageSetupOperateParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PageSetupResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PaginatedSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PasswordRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PasteOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PatternFill.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PclSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PdfSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PdfSecurityOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PicFormatOption.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Picture.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PictureResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Pictures.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PicturesResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotColumn.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotField.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotFieldResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotFilter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotFilterResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotFiltersResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotGlobalizationSettings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotTable.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotTableFieldRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotTableOperateParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotTableResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotTables.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PivotTablesResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PlotArea.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PlotAreaResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\PptxSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ProtectSheetParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ProtectWorkbookRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Protection.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RadioButton.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RadioButtonResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Range.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RangeConvertRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RangeCopyRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RangeResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RangeSetOutlineBorderRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RangeSetStyleRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RangeSortRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RangeValueResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Ranges.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RangesResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RectangleShape.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RectangleShapeResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RemoveCharactersByCharacter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RemoveCharactersByPosition.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RemoveCharactersOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RemoveDuplicatesOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RenderingFont.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RenderingWatermark.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ResultDestination.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Row.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RowResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Rows.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\RowsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SaveFilesToCloudResult.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SaveFilesToCloudResultResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SaveOptionsData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SaveResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SaveResult.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SaveResultTaskParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ScopeItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ScopeOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ScrollBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ScrollBarResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SearchResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Series.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SeriesItems.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SeriesResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SeriesesResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ShadowEffect.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Shape.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ShapeOperateParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ShapeResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Shapes.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ShapesResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SingleValue.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SingleValueResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SmartMarkerTaskParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SolidFill.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SortKey.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Sparkline.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SparklineGroup.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SparklineGroupResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SparklineGroups.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SparklineGroupsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SpecifyCellsObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SpecifyWordsCountOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Spinner.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SpinnerResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SplitResult.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SplitResultResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SplitTextOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SplitWorkbookTaskParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SpreadsheetML2003SaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SpreadsheetTemplate.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SqlScriptSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\StorageExist.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\StorageFile.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Style.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\StyleFormatCondition.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\StyleResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Styles.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\StylesResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\SvgSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TablePositionInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TableTotalRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TaskData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TaskDescription.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TaskParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TaskResultParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TaskRunResult.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TaskRunResultResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TextBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TextBoxResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TextFormatCondition.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TextItem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TextItemResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TextItems.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TextItemsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TextOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TextWaterMarkerRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TextureFill.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ThemeColor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TickLabels.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TickLabelsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TilePicOption.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TimePeriodFormatCondition.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Title.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TitleResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Top10.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Top10Filter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Trendline.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TrendlineResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Trendlines.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TrendlinesResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TrimContentOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\TxtSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\UnpivotColumn.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Validation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ValidationResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Validations.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\ValidationsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\VerticalPageBreak.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\VerticalPageBreakResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\VerticalPageBreaks.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\VerticalPageBreaksResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Walls.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WallsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WordCaseOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WordsCountOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Workbook.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorkbookEncryptionRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorkbookOperateParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorkbookProtectionRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorkbookReplaceResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorkbookResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorkbookSettings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorkbookSettingsOperateParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorkbookSettingsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorkbooksResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Worksheet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorksheetDataStatistics.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorksheetMovingRequest.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorksheetOperateParameter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorksheetReplaceResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorksheetResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\Worksheets.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WorksheetsResponse.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\WriteProtection.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\XlsSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\XlsbSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\XmlDataBinding.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\XmlMap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\XmlSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\model\XpsSaveOptions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\feature\Converter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\feature\DataCleansing.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\feature\DataProcessing.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\feature\Datasource.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\feature\Editor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\feature\Feature.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\feature\Reporting.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\feature\Searcher.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\feature\WorkbookRef.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\cells.cloud-sdk-cpp-dev\src\CurlHttpClient.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\cells.cloud-sdk-cpp-dev\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{A9EF6E04-3385-34FB-BE33-2F96D1081CEC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

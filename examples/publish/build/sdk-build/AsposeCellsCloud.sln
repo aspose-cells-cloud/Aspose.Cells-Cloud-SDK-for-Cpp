@@ -1,0 +1,97 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ALL_BUILD", "ALL_BUILD.vcxproj", "{715FB09C-65D0-32FB-B154-DB8A1F788BF2}"
+	ProjectSection(ProjectDependencies) = postProject
+		{20B695A7-C076-324F-8AE1-DBAAEE5FA732} = {20B695A7-C076-324F-8AE1-DBAAEE5FA732}
+		{E9C2BD46-258F-3BEE-AFD7-CFFB48060156} = {E9C2BD46-258F-3BEE-AFD7-CFFB48060156}
+		{6544BD69-17D8-3F21-85D5-AC9FB0B91CF4} = {6544BD69-17D8-3F21-85D5-AC9FB0B91CF4}
+		{4639FA65-AA64-397F-A36C-C2AF635A9061} = {4639FA65-AA64-397F-A36C-C2AF635A9061}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "INSTALL", "INSTALL.vcxproj", "{23ADDF90-01D4-32E6-AFAB-DE4D4A53E030}"
+	ProjectSection(ProjectDependencies) = postProject
+		{715FB09C-65D0-32FB-B154-DB8A1F788BF2} = {715FB09C-65D0-32FB-B154-DB8A1F788BF2}
+		{20B695A7-C076-324F-8AE1-DBAAEE5FA732} = {20B695A7-C076-324F-8AE1-DBAAEE5FA732}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ZERO_CHECK", "ZERO_CHECK.vcxproj", "{20B695A7-C076-324F-8AE1-DBAAEE5FA732}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "asposecellscloud", "src\asposecellscloud.vcxproj", "{E9C2BD46-258F-3BEE-AFD7-CFFB48060156}"
+	ProjectSection(ProjectDependencies) = postProject
+		{20B695A7-C076-324F-8AE1-DBAAEE5FA732} = {20B695A7-C076-324F-8AE1-DBAAEE5FA732}
+		{4639FA65-AA64-397F-A36C-C2AF635A9061} = {4639FA65-AA64-397F-A36C-C2AF635A9061}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "asposecellscloud_dll", "src\asposecellscloud_dll.vcxproj", "{6544BD69-17D8-3F21-85D5-AC9FB0B91CF4}"
+	ProjectSection(ProjectDependencies) = postProject
+		{20B695A7-C076-324F-8AE1-DBAAEE5FA732} = {20B695A7-C076-324F-8AE1-DBAAEE5FA732}
+		{4639FA65-AA64-397F-A36C-C2AF635A9061} = {4639FA65-AA64-397F-A36C-C2AF635A9061}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "asposecellscloud_objects", "src\asposecellscloud_objects.vcxproj", "{4639FA65-AA64-397F-A36C-C2AF635A9061}"
+	ProjectSection(ProjectDependencies) = postProject
+		{20B695A7-C076-324F-8AE1-DBAAEE5FA732} = {20B695A7-C076-324F-8AE1-DBAAEE5FA732}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+		MinSizeRel|x64 = MinSizeRel|x64
+		RelWithDebInfo|x64 = RelWithDebInfo|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{715FB09C-65D0-32FB-B154-DB8A1F788BF2}.Debug|x64.ActiveCfg = Debug|x64
+		{715FB09C-65D0-32FB-B154-DB8A1F788BF2}.Debug|x64.Build.0 = Debug|x64
+		{715FB09C-65D0-32FB-B154-DB8A1F788BF2}.Release|x64.ActiveCfg = Release|x64
+		{715FB09C-65D0-32FB-B154-DB8A1F788BF2}.Release|x64.Build.0 = Release|x64
+		{715FB09C-65D0-32FB-B154-DB8A1F788BF2}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{715FB09C-65D0-32FB-B154-DB8A1F788BF2}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
+		{715FB09C-65D0-32FB-B154-DB8A1F788BF2}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{715FB09C-65D0-32FB-B154-DB8A1F788BF2}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
+		{23ADDF90-01D4-32E6-AFAB-DE4D4A53E030}.Debug|x64.ActiveCfg = Debug|x64
+		{23ADDF90-01D4-32E6-AFAB-DE4D4A53E030}.Release|x64.ActiveCfg = Release|x64
+		{23ADDF90-01D4-32E6-AFAB-DE4D4A53E030}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{23ADDF90-01D4-32E6-AFAB-DE4D4A53E030}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{20B695A7-C076-324F-8AE1-DBAAEE5FA732}.Debug|x64.ActiveCfg = Debug|x64
+		{20B695A7-C076-324F-8AE1-DBAAEE5FA732}.Debug|x64.Build.0 = Debug|x64
+		{20B695A7-C076-324F-8AE1-DBAAEE5FA732}.Release|x64.ActiveCfg = Release|x64
+		{20B695A7-C076-324F-8AE1-DBAAEE5FA732}.Release|x64.Build.0 = Release|x64
+		{20B695A7-C076-324F-8AE1-DBAAEE5FA732}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{20B695A7-C076-324F-8AE1-DBAAEE5FA732}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
+		{20B695A7-C076-324F-8AE1-DBAAEE5FA732}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{20B695A7-C076-324F-8AE1-DBAAEE5FA732}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
+		{E9C2BD46-258F-3BEE-AFD7-CFFB48060156}.Debug|x64.ActiveCfg = Debug|x64
+		{E9C2BD46-258F-3BEE-AFD7-CFFB48060156}.Debug|x64.Build.0 = Debug|x64
+		{E9C2BD46-258F-3BEE-AFD7-CFFB48060156}.Release|x64.ActiveCfg = Release|x64
+		{E9C2BD46-258F-3BEE-AFD7-CFFB48060156}.Release|x64.Build.0 = Release|x64
+		{E9C2BD46-258F-3BEE-AFD7-CFFB48060156}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{E9C2BD46-258F-3BEE-AFD7-CFFB48060156}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
+		{E9C2BD46-258F-3BEE-AFD7-CFFB48060156}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{E9C2BD46-258F-3BEE-AFD7-CFFB48060156}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
+		{6544BD69-17D8-3F21-85D5-AC9FB0B91CF4}.Debug|x64.ActiveCfg = Debug|x64
+		{6544BD69-17D8-3F21-85D5-AC9FB0B91CF4}.Debug|x64.Build.0 = Debug|x64
+		{6544BD69-17D8-3F21-85D5-AC9FB0B91CF4}.Release|x64.ActiveCfg = Release|x64
+		{6544BD69-17D8-3F21-85D5-AC9FB0B91CF4}.Release|x64.Build.0 = Release|x64
+		{6544BD69-17D8-3F21-85D5-AC9FB0B91CF4}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{6544BD69-17D8-3F21-85D5-AC9FB0B91CF4}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
+		{6544BD69-17D8-3F21-85D5-AC9FB0B91CF4}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{6544BD69-17D8-3F21-85D5-AC9FB0B91CF4}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
+		{4639FA65-AA64-397F-A36C-C2AF635A9061}.Debug|x64.ActiveCfg = Debug|x64
+		{4639FA65-AA64-397F-A36C-C2AF635A9061}.Debug|x64.Build.0 = Debug|x64
+		{4639FA65-AA64-397F-A36C-C2AF635A9061}.Release|x64.ActiveCfg = Release|x64
+		{4639FA65-AA64-397F-A36C-C2AF635A9061}.Release|x64.Build.0 = Release|x64
+		{4639FA65-AA64-397F-A36C-C2AF635A9061}.MinSizeRel|x64.ActiveCfg = MinSizeRel|x64
+		{4639FA65-AA64-397F-A36C-C2AF635A9061}.MinSizeRel|x64.Build.0 = MinSizeRel|x64
+		{4639FA65-AA64-397F-A36C-C2AF635A9061}.RelWithDebInfo|x64.ActiveCfg = RelWithDebInfo|x64
+		{4639FA65-AA64-397F-A36C-C2AF635A9061}.RelWithDebInfo|x64.Build.0 = RelWithDebInfo|x64
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A54EC12E-E001-3EA5-847D-A4A6A0E492BF}
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal
