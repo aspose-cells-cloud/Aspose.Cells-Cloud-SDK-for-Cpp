@@ -169,40 +169,6 @@ A complete runnable project—six cases against the live API, consuming the SDK 
 | [DBF](https://docs.fileformat.com/database/dbf/)                  | DBF (dBase) database file                                                                                                                                                           |          | &radic;  |
 | [XHTML](https://docs.fileformat.com/web/xhtml/)                   | XHTML File Format                                                                                                                                                                   |          | &radic;  |
 
-## Architecture
-
-```
-      your application
-              │
-   ┌──────────┴───────────┐
-   │   feature layer      │  hand-written, high-level helpers
-   │   Converter ·        │  (Converter, DataProcessing, DataCleansing,
-   │   DataProcessing ·   │   Editor, Searcher, Reporting, Datasource)
-   │   DataCleansing ·    │  read from a DataSource, write to a DataSink
-   │   Editor · Searcher ·│
-   │   Reporting          │
-   └──────────┬───────────┘
-              │
-   ┌──────────┴───────────┐
-   │   request layer      │  460 generated request classes
-   │   model layer        │  484 generated model classes
-   └──────────┬───────────┘
-              │
-   ┌──────────┴───────────┐
-   │  AsposeCellsCloudClient │  OAuth2 client-credentials, retries,
-   │  Configuration          │  per-request timeout budget
-   └──────────┬───────────┘
-              │
-         IHttpClient            injectable transport
-       (CurlHttpClient)         (libcurl backend built in)
-              │
-      Aspose.Cells Cloud REST API
-```
-
-- **Feature layer** — `Aspose::Cells::Cloud::{Converter, DataProcessing, DataCleansing, Editor, Searcher, Reporting}` plus the shared `Datasource` plumbing (`FilePathSource`, `BytesSource`, `ReaderSource`, `FilePathSink`, `BytesSink`, `UrlPathSink`) and `WorkbookRef` for cloud files. Category options are folded through `Feature::FeatureOption`.
-- **Request/model layer** — generated 1:1 from the specification, so a new API means regenerating, not hand-editing.
-- **Client** — `AsposeCellsCloudClient` owns a `Configuration` and an `IHttpClient`. It obtains and refreshes the OAuth2 access token itself; `Do()` returns the raw `HttpResponse`, `Execute<T>()` deserializes and throws `CellsCloudException` (HTTP status code included) on failure. A per-request timeout (60s by default, `Configuration::SetTimeoutSeconds`) bounds every call.
-
 ## Developer Reference
 
 ### Manipulate Excel and other spreadsheet files in the Cloud
@@ -250,3 +216,7 @@ The Aspose.Cells Cloud SDK is available in multiple popular programming language
 [![Python](https://img.shields.io/badge/Python-14354C.svg?style=for-the-badge&logo=python&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-python) [![Python](https://img.shields.io/badge/pip-asposecellscloud-blue?logo=pypi&style=for-the-badge)](https://pypi.org/project/asposecellscloud/)
 
 [![Ruby](https://img.shields.io/badge/Ruby-CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-ruby) [![Ruby](https://img.shields.io/badge/Gem-aspose__cells__cloud-red?logo=ruby&style=for-the-badge)](https://rubygems.org/gems/aspose_cells_cloud)
+
+We are excited to announce the release of version 26.11 for the C++ SDK, bringing several important updates to enhance stability and developer experience. The README has been refreshed with clearer guidance, while a number of request headers—including those for cell operations, report generation, and page conversion—have been refined to ensure better alignment with the latest cloud API specifications and improved type safety.
+
+This release focuses on internal improvements and documentation enhancements, particularly around report generation workflows and page export functionality. Developers can expect more consistent request structures across the SDK, making it easier to integrate and maintain applications using Aspose.Cells Cloud services. As always, we recommend upgrading to take advantage of these refinements and to stay current with the evolving feature set.

@@ -15,14 +15,16 @@ class PostSetCellHtmlStringRequest : public HttpRequest {
 public:
     using ClassName = PostSetCellHtmlStringRequest;
 
-    static std::shared_ptr<ClassName> Create(const std::string& name, const std::string& sheetName, const std::string& cellName) {
+    static std::shared_ptr<ClassName> Create(const std::string& name, const std::string& sheetName, const std::string& cellName, const std::string& htmlContent) {
         if (name.empty()) throw std::invalid_argument("name must not be empty");
         if (sheetName.empty()) throw std::invalid_argument("sheetName must not be empty");
         if (cellName.empty()) throw std::invalid_argument("cellName must not be empty");
+        if (htmlContent.empty()) throw std::invalid_argument("HtmlContent must not be empty");
         auto request = std::make_shared<ClassName>();
         request->_name = name;
         request->_sheetName = sheetName;
         request->_cellName = cellName;
+        request->_htmlContent = htmlContent;
         return request;
     }
 
@@ -48,11 +50,12 @@ public:
 
     HeaderParameters GetHeaderParameters() const override {
         HeaderParameters headers;
+        headers.emplace_back("Content-Type", "application/json");
         return headers;
     }
 
     std::optional<nlohmann::json> GetBody() const override {
-        return std::nullopt;
+        return nlohmann::json(_htmlContent);
     }
 
     MultipartForm GetMultipartForm() const override {
@@ -63,6 +66,7 @@ private:
     std::string _name;
     std::string _sheetName;
     std::string _cellName;
+    std::string _htmlContent;
     std::string _folder;
     std::string _storageName;
 };
