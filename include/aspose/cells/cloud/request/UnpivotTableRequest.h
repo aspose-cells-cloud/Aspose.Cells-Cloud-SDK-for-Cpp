@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// UnpivotTableRequest Switch rows and columns in the spreadsheet..
+/// UnpivotTableRequest Unpivots data from the specified table, converting columns to rows..
 class UnpivotTableRequest : public HttpRequest {
 public:
     using ClassName = UnpivotTableRequest;
@@ -37,6 +37,7 @@ public:
         return request;
     }
 
+    /// If true, empty cells are skipped in the output. Default is true.
     UnpivotTableRequest& SetSkipEmptyValue(std::optional<bool> value) { _skipEmptyValue = std::move(value); return *this; }
     /// (Optional) The folder path where the workbook is stored. The default is null.
     UnpivotTableRequest& SetOutPath(std::string value) { _outPath = std::move(value); return *this; }

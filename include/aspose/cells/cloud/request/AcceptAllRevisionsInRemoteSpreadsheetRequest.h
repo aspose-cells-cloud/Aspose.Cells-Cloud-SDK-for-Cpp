@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// AcceptAllRevisionsInRemoteSpreadsheetRequest.
+/// AcceptAllRevisionsInRemoteSpreadsheetRequest Accepts all tracked changes (revisions) in a remote spreadsheet..
 class AcceptAllRevisionsInRemoteSpreadsheetRequest : public HttpRequest {
 public:
     using ClassName = AcceptAllRevisionsInRemoteSpreadsheetRequest;
@@ -22,6 +22,7 @@ public:
         return request;
     }
 
+    /// The folder path where the workbook is stored.
     AcceptAllRevisionsInRemoteSpreadsheetRequest& SetFolder(std::string value) { _folder = std::move(value); return *this; }
     /// (Optional) The name of the storage if using custom cloud storage. Use default storage if omitted.
     AcceptAllRevisionsInRemoteSpreadsheetRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }

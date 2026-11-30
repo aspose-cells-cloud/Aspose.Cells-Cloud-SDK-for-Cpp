@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// CalculationFormulaRequest.
+/// CalculationFormulaRequest Calculates a formula expression and returns the result..
 class CalculationFormulaRequest : public HttpRequest {
 public:
     using ClassName = CalculationFormulaRequest;

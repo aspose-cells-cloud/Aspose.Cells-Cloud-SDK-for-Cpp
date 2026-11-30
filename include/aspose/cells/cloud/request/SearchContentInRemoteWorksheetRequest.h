@@ -26,7 +26,7 @@ public:
         return request;
     }
 
-    /// Ignore the text of the search.
+    /// Ignore the text case of the search. Default is true.
     SearchContentInRemoteWorksheetRequest& SetIgnoringCase(std::optional<bool> value) { _ignoringCase = std::move(value); return *this; }
     /// The folder path where the workbook is stored.
     SearchContentInRemoteWorksheetRequest& SetFolder(std::string value) { _folder = std::move(value); return *this; }
@@ -37,7 +37,7 @@ public:
     /// The password for opening spreadsheet file.
     SearchContentInRemoteWorksheetRequest& SetPassword(std::string value) { _password = std::move(value); return *this; }
 
-    HttpMethod GetMethod() const override { return HttpMethod::Put; }
+    HttpMethod GetMethod() const override { return HttpMethod::Get; }
 
     std::string GetApiVersion() const override { return "v4.0"; }
 

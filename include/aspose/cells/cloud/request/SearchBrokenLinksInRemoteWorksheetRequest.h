@@ -33,7 +33,7 @@ public:
     /// The password for opening spreadsheet file.
     SearchBrokenLinksInRemoteWorksheetRequest& SetPassword(std::string value) { _password = std::move(value); return *this; }
 
-    HttpMethod GetMethod() const override { return HttpMethod::Put; }
+    HttpMethod GetMethod() const override { return HttpMethod::Get; }
 
     std::string GetApiVersion() const override { return "v4.0"; }
 

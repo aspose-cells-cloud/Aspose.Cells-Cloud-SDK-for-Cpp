@@ -35,6 +35,9 @@ public:
         return request;
     }
 
+    TranslateTextFileRequest& SetCustomEndpoint(std::string value) { _customEndpoint = std::move(value); return *this; }
+    TranslateTextFileRequest& SetCustomApiKey(std::string value) { _customApiKey = std::move(value); return *this; }
+    TranslateTextFileRequest& SetCustomModel(std::string value) { _customModel = std::move(value); return *this; }
     /// Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior.
     TranslateTextFileRequest& SetRegion(std::string value) { _region = std::move(value); return *this; }
     /// The password for opening spreadsheet file.
@@ -54,6 +57,9 @@ public:
     QueryParameters GetQueryParameters() const override {
         QueryParameters params;
         params.emplace_back("targetLanguage", _targetLanguage);
+        if (!_customEndpoint.empty()) params.emplace_back("customEndpoint", _customEndpoint);
+        if (!_customApiKey.empty()) params.emplace_back("customApiKey", _customApiKey);
+        if (!_customModel.empty()) params.emplace_back("customModel", _customModel);
         if (!_region.empty()) params.emplace_back("region", _region);
         if (!_password.empty()) params.emplace_back("password", _password);
         return params;
@@ -78,6 +84,9 @@ public:
 private:
     std::string _spreadsheet;
     std::string _targetLanguage;
+    std::string _customEndpoint;
+    std::string _customApiKey;
+    std::string _customModel;
     std::string _region;
     std::string _password;
     std::vector<uint8_t> _spreadsheetData;

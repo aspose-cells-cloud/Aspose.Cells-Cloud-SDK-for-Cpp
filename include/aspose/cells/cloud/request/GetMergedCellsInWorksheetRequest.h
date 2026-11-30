@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// GetMergedCellsInWorksheetRequest Get all merged cell area form a local spreadsheet worksheet..
+/// GetMergedCellsInWorksheetRequest Get all merged cell areas from a local spreadsheet worksheet..
 class GetMergedCellsInWorksheetRequest : public HttpRequest {
 public:
     using ClassName = GetMergedCellsInWorksheetRequest;

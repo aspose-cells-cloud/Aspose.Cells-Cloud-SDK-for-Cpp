@@ -52,7 +52,7 @@ public:
     std::string GetApiVersion() const override { return "v4.0"; }
 
     std::string GetPath() const override {
-        return "/cells/calculate/aggergate/color";
+        return "/cells/calculate/aggregate/color";
     }
 
     QueryParameters GetQueryParameters() const override {

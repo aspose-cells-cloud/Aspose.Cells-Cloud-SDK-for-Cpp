@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// SpreadsheetDigitalsignatureRequest.
+/// SpreadsheetDigitalsignatureRequest Adds digital signatures to Excel spreadsheets using X.509 certificates (.pfx files) for document authentication and integrity verification..
 class SpreadsheetDigitalsignatureRequest : public HttpRequest {
 public:
     using ClassName = SpreadsheetDigitalsignatureRequest;

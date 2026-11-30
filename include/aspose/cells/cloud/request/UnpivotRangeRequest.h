@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// UnpivotRangeRequest Switch rows and columns in the spreadsheet..
+/// UnpivotRangeRequest Unpivots data from the specified range, converting columns to rows..
 class UnpivotRangeRequest : public HttpRequest {
 public:
     using ClassName = UnpivotRangeRequest;
@@ -39,6 +39,7 @@ public:
         return request;
     }
 
+    /// If true, empty cells are skipped in the output. Default is true.
     UnpivotRangeRequest& SetSkipEmptyValue(std::optional<bool> value) { _skipEmptyValue = std::move(value); return *this; }
     /// (Optional) The folder path where the workbook is stored. The default is null.
     UnpivotRangeRequest& SetOutPath(std::string value) { _outPath = std::move(value); return *this; }

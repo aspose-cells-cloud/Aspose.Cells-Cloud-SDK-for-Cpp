@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// GetStructureInRemoteSpreadsheetRequest Structurally convert the core metadata, worksheets, tables, pivot tables, charts, shapes, and other information of an Excel workbook into a JObject type JSON object, for scenarios such as data export, API responses, and log recording..
+/// GetStructureInRemoteSpreadsheetRequest Extracts the structural information of a remote spreadsheet as a JSON object..
 class GetStructureInRemoteSpreadsheetRequest : public HttpRequest {
 public:
     using ClassName = GetStructureInRemoteSpreadsheetRequest;
@@ -22,6 +22,7 @@ public:
         return request;
     }
 
+    /// The folder path where the workbook is stored.
     GetStructureInRemoteSpreadsheetRequest& SetFolder(std::string value) { _folder = std::move(value); return *this; }
     /// (Optional) The name of the storage if using custom cloud storage. Use default storage if omitted.
     GetStructureInRemoteSpreadsheetRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }

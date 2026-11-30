@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// AcceptAllRevisionsRequest.
+/// AcceptAllRevisionsRequest Accepts all tracked changes (revisions) in the local spreadsheet..
 class AcceptAllRevisionsRequest : public HttpRequest {
 public:
     using ClassName = AcceptAllRevisionsRequest;
