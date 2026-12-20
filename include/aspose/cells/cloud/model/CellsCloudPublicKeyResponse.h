@@ -8,7 +8,7 @@ namespace Aspose::Cells::Cloud {
 
 class CellsCloudPublicKey;
 
-/// CellsCloudPublicKeyResponse
+/// CellsCloudPublicKeyResponse Represents the response containing the CellsCloud public key used for encryption operations.
 class CellsCloudPublicKeyResponse : public CellsCloudResponse {
 public:
     virtual ~CellsCloudPublicKeyResponse() = default;

@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// CopyFileRequest.
+/// CopyFileRequest Copy file.
 class CopyFileRequest : public HttpRequest {
 public:
     using ClassName = CopyFileRequest;
@@ -24,8 +24,11 @@ public:
         return request;
     }
 
+    /// Source storage name
     CopyFileRequest& SetSrcStorageName(std::string value) { _srcStorageName = std::move(value); return *this; }
+    /// Destination storage name
     CopyFileRequest& SetDestStorageName(std::string value) { _destStorageName = std::move(value); return *this; }
+    /// File version ID to copy
     CopyFileRequest& SetVersionId(std::string value) { _versionId = std::move(value); return *this; }
 
     HttpMethod GetMethod() const override { return HttpMethod::Put; }

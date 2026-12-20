@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// SearchBrokenLinksInRemoteSpreadsheet_LegacyPutRequest Deprecated PUT route for String). This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route. It will be removed in a future major version..
+/// SearchBrokenLinksInRemoteSpreadsheet_LegacyPutRequest Deprecated PUT route for SearchBrokenLinksInRemoteSpreadsheet. This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route. It will be removed in a future major version..
 class SearchBrokenLinksInRemoteSpreadsheet_LegacyPutRequest : public HttpRequest {
 public:
     using ClassName = SearchBrokenLinksInRemoteSpreadsheet_LegacyPutRequest;
@@ -22,8 +22,11 @@ public:
         return request;
     }
 
+    /// Specify the worksheet for the lookup.
     SearchBrokenLinksInRemoteSpreadsheet_LegacyPutRequest& SetWorksheet(std::string value) { _worksheet = std::move(value); return *this; }
+    /// Specify the cell area for the lookup
     SearchBrokenLinksInRemoteSpreadsheet_LegacyPutRequest& SetCellArea(std::string value) { _cellArea = std::move(value); return *this; }
+    /// The folder path where the workbook is stored.
     SearchBrokenLinksInRemoteSpreadsheet_LegacyPutRequest& SetFolder(std::string value) { _folder = std::move(value); return *this; }
     /// (Optional) The name of the storage if using custom cloud storage. Use default storage if omitted.
     SearchBrokenLinksInRemoteSpreadsheet_LegacyPutRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }

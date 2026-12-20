@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// CellsCloudFileInfo
+/// CellsCloudFileInfo Cells Cloud File information description.
 class CellsCloudFileInfo {
 public:
     virtual ~CellsCloudFileInfo() = default;

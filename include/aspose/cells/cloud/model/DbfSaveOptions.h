@@ -6,7 +6,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// DbfSaveOptions
+/// DbfSaveOptions Represents the options of saving dbf file.
 class DbfSaveOptions : public SaveOptions {
 public:
     virtual ~DbfSaveOptions() = default;

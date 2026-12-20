@@ -9,7 +9,7 @@ namespace Aspose::Cells::Cloud {
 
 class Color;
 
-/// RenderingFont
+/// RenderingFont Font for rendering.
 class RenderingFont {
 public:
     virtual ~RenderingFont() = default;

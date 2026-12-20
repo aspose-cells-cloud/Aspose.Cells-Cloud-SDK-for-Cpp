@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// GetDiscUsageRequest.
+/// GetDiscUsageRequest Get disc usage.
 class GetDiscUsageRequest : public HttpRequest {
 public:
     using ClassName = GetDiscUsageRequest;
@@ -19,6 +19,7 @@ public:
         return request;
     }
 
+    /// Storage name
     GetDiscUsageRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }
 
     HttpMethod GetMethod() const override { return HttpMethod::Get; }

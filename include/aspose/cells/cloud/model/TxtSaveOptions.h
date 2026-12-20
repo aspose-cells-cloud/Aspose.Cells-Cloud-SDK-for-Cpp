@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// TxtSaveOptions
+/// TxtSaveOptions Represents the options of saving .txt file.
 class TxtSaveOptions : public SaveOptions {
 public:
     virtual ~TxtSaveOptions() = default;

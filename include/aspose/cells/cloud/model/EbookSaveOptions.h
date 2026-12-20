@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// EbookSaveOptions
+/// EbookSaveOptions Represents options of saving an ebook file (e.g. EPUB, MOBI). Inherits HTML export options to generate the ebook content.
 class EbookSaveOptions : public HtmlSaveOptions {
 public:
     virtual ~EbookSaveOptions() = default;

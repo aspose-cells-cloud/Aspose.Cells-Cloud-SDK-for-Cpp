@@ -5,7 +5,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// DifSaveOptions
+/// DifSaveOptions Represents the options of saving dif file.
 class DifSaveOptions : public SaveOptions {
 public:
     virtual ~DifSaveOptions() = default;

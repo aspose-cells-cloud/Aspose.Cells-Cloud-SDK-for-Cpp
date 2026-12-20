@@ -6,7 +6,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// SaveOptions
+/// SaveOptions Represents all save options
 class SaveOptions {
 public:
     virtual ~SaveOptions() = default;

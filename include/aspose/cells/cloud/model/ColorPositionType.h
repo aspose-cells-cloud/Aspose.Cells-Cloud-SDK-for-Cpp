@@ -2,7 +2,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// ColorPositionType (enumerators are server-defined).
+/// ColorPositionType Specifies whether the color applies to the font or the background of a cell. (enumerators are server-defined).
 enum class ColorPositionType {
 };
 

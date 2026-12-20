@@ -4,7 +4,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// ObjectExistsExtensions  (abstract in the specification)
+/// ObjectExistsExtensions File information extensions.  (abstract in the specification)
 class ObjectExistsExtensions {
 public:
     virtual ~ObjectExistsExtensions() = default;

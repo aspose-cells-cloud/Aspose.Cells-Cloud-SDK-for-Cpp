@@ -12,7 +12,7 @@ namespace Aspose::Cells::Cloud {
 class PdfSecurityOptions;
 class RenderingWatermark;
 
-/// PdfSaveOptions
+/// PdfSaveOptions Represents options of saving pdf file.
 class PdfSaveOptions : public SaveOptions {
 public:
     virtual ~PdfSaveOptions() = default;

@@ -6,7 +6,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// FormulaCalculateResultResponse
+/// FormulaCalculateResultResponse Represents the response containing the calculated result of a formula in a specified worksheet.
 class FormulaCalculateResultResponse : public CellsCloudResponse {
 public:
     virtual ~FormulaCalculateResultResponse() = default;

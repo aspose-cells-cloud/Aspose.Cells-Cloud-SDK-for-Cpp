@@ -8,7 +8,7 @@ namespace Aspose::Cells::Cloud {
 
 class SaveResult;
 
-/// SaveResponse
+/// SaveResponse Represents the Save Response.
 class SaveResponse : public CellsCloudResponse {
 public:
     virtual ~SaveResponse() = default;

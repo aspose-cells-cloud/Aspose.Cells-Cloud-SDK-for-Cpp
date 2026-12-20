@@ -11,7 +11,7 @@ namespace Aspose::Cells::Cloud {
 
 class CellArea;
 
-/// SqlScriptSaveOptions
+/// SqlScriptSaveOptions Represents the options of saving .sql file.
 class SqlScriptSaveOptions : public SaveOptions {
 public:
     virtual ~SqlScriptSaveOptions() = default;

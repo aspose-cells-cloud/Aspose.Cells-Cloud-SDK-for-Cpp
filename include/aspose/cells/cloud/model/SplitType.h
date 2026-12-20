@@ -2,7 +2,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// SplitType (enumerators are server-defined).
+/// SplitType Specifies the direction in which text is split into separate cells. (enumerators are server-defined).
 enum class SplitType {
 };
 

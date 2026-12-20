@@ -2,7 +2,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// ConvertTextType (enumerators are server-defined).
+/// ConvertTextType Specifies the type of text conversion to apply. (enumerators are server-defined).
 enum class ConvertTextType {
 };
 

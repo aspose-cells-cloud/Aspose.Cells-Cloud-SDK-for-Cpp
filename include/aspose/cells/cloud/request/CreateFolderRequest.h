@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// CreateFolderRequest.
+/// CreateFolderRequest Create the folder.
 class CreateFolderRequest : public HttpRequest {
 public:
     using ClassName = CreateFolderRequest;
@@ -22,6 +22,7 @@ public:
         return request;
     }
 
+    /// Storage name
     CreateFolderRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }
 
     HttpMethod GetMethod() const override { return HttpMethod::Put; }

@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// ImageOrPrintOptions
+/// ImageOrPrintOptions Allows to specify options when rendering worksheet to images, printing worksheet or rendering chart to image.
 class ImageOrPrintOptions {
 public:
     virtual ~ImageOrPrintOptions() = default;

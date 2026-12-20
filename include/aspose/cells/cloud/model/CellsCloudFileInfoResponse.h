@@ -8,7 +8,7 @@ namespace Aspose::Cells::Cloud {
 
 class CellsCloudFileInfo;
 
-/// CellsCloudFileInfoResponse
+/// CellsCloudFileInfoResponse Represents the CellsCloudFileInfo Response.
 class CellsCloudFileInfoResponse : public CellsCloudResponse {
 public:
     virtual ~CellsCloudFileInfoResponse() = default;

@@ -12,7 +12,7 @@ namespace Aspose::Cells::Cloud {
 
 class CellArea;
 
-/// XmlSaveOptions
+/// XmlSaveOptions Represents the options of saving an XML file.
 class XmlSaveOptions : public SaveOptions {
 public:
     virtual ~XmlSaveOptions() = default;

@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// DeleteFileRequest.
+/// DeleteFileRequest Delete file.
 class DeleteFileRequest : public HttpRequest {
 public:
     using ClassName = DeleteFileRequest;
@@ -22,7 +22,9 @@ public:
         return request;
     }
 
+    /// Storage name
     DeleteFileRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }
+    /// File version ID to delete
     DeleteFileRequest& SetVersionId(std::string value) { _versionId = std::move(value); return *this; }
 
     HttpMethod GetMethod() const override { return HttpMethod::Delete; }

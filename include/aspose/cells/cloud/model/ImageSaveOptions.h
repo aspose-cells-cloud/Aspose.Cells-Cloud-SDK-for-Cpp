@@ -8,7 +8,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// ImageSaveOptions
+/// ImageSaveOptions Represents options of saving image file.
 class ImageSaveOptions : public SaveOptions {
 public:
     virtual ~ImageSaveOptions() = default;

@@ -8,7 +8,7 @@ namespace Aspose::Cells::Cloud {
 
 class SaveOptions;
 
-/// SaveOptionsData
+/// SaveOptionsData Represents the data for a save operation, including the save options, target filename, and storage.
 class SaveOptionsData {
 public:
     virtual ~SaveOptionsData() = default;

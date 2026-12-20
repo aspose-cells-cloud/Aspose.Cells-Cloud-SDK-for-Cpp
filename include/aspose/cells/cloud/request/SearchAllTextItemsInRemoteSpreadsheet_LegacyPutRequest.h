@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// SearchAllTextItemsInRemoteSpreadsheet_LegacyPutRequest Deprecated PUT route for String). This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route. It will be removed in a future major version..
+/// SearchAllTextItemsInRemoteSpreadsheet_LegacyPutRequest Deprecated PUT route for SearchAllTextItemsInRemoteSpreadsheet. This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route. It will be removed in a future major version..
 class SearchAllTextItemsInRemoteSpreadsheet_LegacyPutRequest : public HttpRequest {
 public:
     using ClassName = SearchAllTextItemsInRemoteSpreadsheet_LegacyPutRequest;

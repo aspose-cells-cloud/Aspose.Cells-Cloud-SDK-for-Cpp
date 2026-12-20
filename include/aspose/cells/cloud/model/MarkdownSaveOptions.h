@@ -6,7 +6,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// MarkdownSaveOptions
+/// MarkdownSaveOptions Represents options of saving .md file.
 class MarkdownSaveOptions : public SaveOptions {
 public:
     virtual ~MarkdownSaveOptions() = default;

@@ -2,7 +2,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// RemoveTextMethodType (enumerators are server-defined).
+/// RemoveTextMethodType Specifies the method used to remove text from cell values. (enumerators are server-defined).
 enum class RemoveTextMethodType {
 };
 

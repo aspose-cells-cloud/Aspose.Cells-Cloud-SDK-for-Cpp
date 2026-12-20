@@ -6,7 +6,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// PclSaveOptions
+/// PclSaveOptions Represents the options of saving a PCL (Printer Command Language) file.
 class PclSaveOptions : public SaveOptions {
 public:
     virtual ~PclSaveOptions() = default;

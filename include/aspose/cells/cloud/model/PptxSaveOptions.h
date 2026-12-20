@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// PptxSaveOptions
+/// PptxSaveOptions Represents the options of saving pptx file.
 class PptxSaveOptions : public PaginatedSaveOptions {
 public:
     virtual ~PptxSaveOptions() = default;

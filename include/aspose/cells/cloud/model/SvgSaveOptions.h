@@ -8,7 +8,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// SvgSaveOptions
+/// SvgSaveOptions Represents the options of saving .svg file.
 class SvgSaveOptions : public SaveOptions {
 public:
     virtual ~SvgSaveOptions() = default;

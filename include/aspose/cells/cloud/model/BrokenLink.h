@@ -5,7 +5,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// BrokenLink
+/// BrokenLink Represents a broken hyperlink found within a spreadsheet, including its location and target address.
 class BrokenLink {
 public:
     virtual ~BrokenLink() = default;

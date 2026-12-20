@@ -5,7 +5,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// TextItem
+/// TextItem Represents a text item found during a text search operation, including its location and content.
 class TextItem {
 public:
     virtual ~TextItem() = default;

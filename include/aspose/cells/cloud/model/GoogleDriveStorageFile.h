@@ -6,7 +6,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// GoogleDriveStorageFile
+/// GoogleDriveStorageFile Google Drive file or folder information
 class GoogleDriveStorageFile : public StorageFile {
 public:
     virtual ~GoogleDriveStorageFile() = default;

@@ -10,7 +10,7 @@ namespace Aspose::Cells::Cloud {
 
 class ImageOrPrintOptions;
 
-/// MHtmlSaveOptions
+/// MHtmlSaveOptions Represents options of saving .mhtml file.
 class MHtmlSaveOptions : public SaveOptions {
 public:
     virtual ~MHtmlSaveOptions() = default;

@@ -10,7 +10,7 @@ namespace Aspose::Cells::Cloud {
 
 class CellArea;
 
-/// JsonSaveOptions
+/// JsonSaveOptions Represents options of saving .json file.
 class JsonSaveOptions : public SaveOptions {
 public:
     virtual ~JsonSaveOptions() = default;

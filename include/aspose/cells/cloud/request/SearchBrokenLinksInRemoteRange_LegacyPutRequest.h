@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// SearchBrokenLinksInRemoteRange_LegacyPutRequest Deprecated PUT route for String). This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route. It will be removed in a future major version..
+/// SearchBrokenLinksInRemoteRange_LegacyPutRequest Deprecated PUT route for SearchBrokenLinksInRemoteRange. This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route. It will be removed in a future major version..
 class SearchBrokenLinksInRemoteRange_LegacyPutRequest : public HttpRequest {
 public:
     using ClassName = SearchBrokenLinksInRemoteRange_LegacyPutRequest;
@@ -26,6 +26,7 @@ public:
         return request;
     }
 
+    /// The folder path where the workbook is stored.
     SearchBrokenLinksInRemoteRange_LegacyPutRequest& SetFolder(std::string value) { _folder = std::move(value); return *this; }
     /// (Optional) The name of the storage if using custom cloud storage. Use default storage if omitted.
     SearchBrokenLinksInRemoteRange_LegacyPutRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }

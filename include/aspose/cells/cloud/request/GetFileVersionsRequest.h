@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// GetFileVersionsRequest.
+/// GetFileVersionsRequest Get file versions.
 class GetFileVersionsRequest : public HttpRequest {
 public:
     using ClassName = GetFileVersionsRequest;
@@ -22,6 +22,7 @@ public:
         return request;
     }
 
+    /// Storage name
     GetFileVersionsRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }
 
     HttpMethod GetMethod() const override { return HttpMethod::Get; }

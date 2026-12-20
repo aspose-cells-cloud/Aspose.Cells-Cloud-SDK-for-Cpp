@@ -6,7 +6,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// Color
+/// Color Color.
 class Color {
 public:
     virtual ~Color() = default;

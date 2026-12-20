@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// OdsSaveOptions
+/// OdsSaveOptions Represents options of saving .ods file.
 class OdsSaveOptions : public SaveOptions {
 public:
     virtual ~OdsSaveOptions() = default;

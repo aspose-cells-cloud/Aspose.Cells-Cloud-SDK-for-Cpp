@@ -2,7 +2,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// AggregateOperation (enumerators are server-defined).
+/// AggregateOperation Specifies the type of aggregate operation to perform on a set of values. (enumerators are server-defined).
 enum class AggregateOperation {
 };
 

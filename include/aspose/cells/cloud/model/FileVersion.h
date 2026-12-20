@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// FileVersion
+/// FileVersion File Version
 class FileVersion : public StorageFile {
 public:
     virtual ~FileVersion() = default;

@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// Range
+/// Range Encapsulates the object that represents a range of cells within a spreadsheet.
 class Range {
 public:
     virtual ~Range() = default;

@@ -5,7 +5,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// CellsCloudPublicKey
+/// CellsCloudPublicKey Represents an RSA public key used for encryption in Cells Cloud operations.
 class CellsCloudPublicKey {
 public:
     virtual ~CellsCloudPublicKey() = default;

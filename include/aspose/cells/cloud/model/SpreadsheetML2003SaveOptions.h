@@ -6,7 +6,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// SpreadsheetML2003SaveOptions
+/// SpreadsheetML2003SaveOptions Represents the options of saving .xml file.
 class SpreadsheetML2003SaveOptions : public SaveOptions {
 public:
     virtual ~SpreadsheetML2003SaveOptions() = default;

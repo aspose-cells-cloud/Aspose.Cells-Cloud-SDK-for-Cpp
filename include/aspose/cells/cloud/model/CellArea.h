@@ -6,7 +6,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// CellArea
+/// CellArea Represent an area of cells.
 class CellArea {
 public:
     virtual ~CellArea() = default;

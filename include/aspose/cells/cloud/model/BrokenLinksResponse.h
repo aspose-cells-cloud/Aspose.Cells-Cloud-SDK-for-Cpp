@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// BrokenLinksResponse
+/// BrokenLinksResponse Represents the response containing a list of broken external links found in a workbook.
 class BrokenLinksResponse : public CellsCloudResponse {
 public:
     virtual ~BrokenLinksResponse() = default;

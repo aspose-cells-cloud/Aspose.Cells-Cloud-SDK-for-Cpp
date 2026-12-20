@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// UploadFileRequest.
+/// UploadFileRequest Upload file.
 class UploadFileRequest : public HttpRequest {
 public:
     using ClassName = UploadFileRequest;
@@ -35,6 +35,7 @@ public:
         return request;
     }
 
+    /// Storage name
     UploadFileRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }
 
     /// Upload files to cloud storage. (as in-memory bytes).

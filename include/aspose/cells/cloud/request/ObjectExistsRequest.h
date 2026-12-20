@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// ObjectExistsRequest.
+/// ObjectExistsRequest Check if file or folder exists.
 class ObjectExistsRequest : public HttpRequest {
 public:
     using ClassName = ObjectExistsRequest;
@@ -22,7 +22,9 @@ public:
         return request;
     }
 
+    /// Storage name
     ObjectExistsRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }
+    /// File version ID
     ObjectExistsRequest& SetVersionId(std::string value) { _versionId = std::move(value); return *this; }
 
     HttpMethod GetMethod() const override { return HttpMethod::Get; }

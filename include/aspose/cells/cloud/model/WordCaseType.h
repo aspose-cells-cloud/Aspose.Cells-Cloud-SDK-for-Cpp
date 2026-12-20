@@ -2,7 +2,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// WordCaseType (enumerators are server-defined).
+/// WordCaseType Defines the types of word case transformations. (enumerators are server-defined).
 enum class WordCaseType {
 };
 

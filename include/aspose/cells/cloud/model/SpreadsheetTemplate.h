@@ -4,7 +4,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// SpreadsheetTemplate
+/// SpreadsheetTemplate Provides predefined spreadsheet template file names for common use cases.
 class SpreadsheetTemplate {
 public:
     virtual ~SpreadsheetTemplate() = default;

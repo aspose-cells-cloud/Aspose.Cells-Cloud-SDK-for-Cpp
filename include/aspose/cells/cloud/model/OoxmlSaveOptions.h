@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// OoxmlSaveOptions
+/// OoxmlSaveOptions Represents options of saving ooxml file.
 class OoxmlSaveOptions : public SaveOptions {
 public:
     virtual ~OoxmlSaveOptions() = default;

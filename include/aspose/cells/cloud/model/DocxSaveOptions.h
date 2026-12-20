@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// DocxSaveOptions
+/// DocxSaveOptions Represents options of saving .docx file.
 class DocxSaveOptions : public PaginatedSaveOptions {
 public:
     virtual ~DocxSaveOptions() = default;

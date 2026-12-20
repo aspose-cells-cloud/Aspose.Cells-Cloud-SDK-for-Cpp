@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// CellsCloudResponse
+/// CellsCloudResponse Represents the CellsCloud Response.
 class CellsCloudResponse {
 public:
     virtual ~CellsCloudResponse() = default;

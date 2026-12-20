@@ -11,7 +11,7 @@ namespace Aspose::Cells::Cloud {
 
 class RenderingFont;
 
-/// RenderingWatermark
+/// RenderingWatermark Watermark for rendering.
 class RenderingWatermark {
 public:
     virtual ~RenderingWatermark() = default;

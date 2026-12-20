@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// AggregateResultByColor
+/// AggregateResultByColor Represents the result of an aggregate operation grouped by cell background or font color.
 class AggregateResultByColor {
 public:
     virtual ~AggregateResultByColor() = default;

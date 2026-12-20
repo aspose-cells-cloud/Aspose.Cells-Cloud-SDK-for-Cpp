@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// AggregateResultByColorResponse
+/// AggregateResultByColorResponse Represents the response containing aggregate results grouped and summarized by cell color.
 class AggregateResultByColorResponse : public CellsCloudResponse {
 public:
     virtual ~AggregateResultByColorResponse() = default;

@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// GetFilesListRequest.
+/// GetFilesListRequest Get all files and folders within a folder.
 class GetFilesListRequest : public HttpRequest {
 public:
     using ClassName = GetFilesListRequest;
@@ -19,7 +19,9 @@ public:
         return request;
     }
 
+    /// Folder path e.g. '/folder'
     GetFilesListRequest& SetPath(std::string value) { _path = std::move(value); return *this; }
+    /// Storage name
     GetFilesListRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }
 
     HttpMethod GetMethod() const override { return HttpMethod::Get; }

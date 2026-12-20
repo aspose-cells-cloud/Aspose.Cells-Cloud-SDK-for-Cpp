@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// XpsSaveOptions
+/// XpsSaveOptions Represents the options of saving .xps file.
 class XpsSaveOptions : public PaginatedSaveOptions {
 public:
     virtual ~XpsSaveOptions() = default;

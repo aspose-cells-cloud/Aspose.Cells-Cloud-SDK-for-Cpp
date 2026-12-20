@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// SearchContentInRemoteRange_LegacyPutRequest Deprecated PUT route for String). This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route. It will be removed in a future major version..
+/// SearchContentInRemoteRange_LegacyPutRequest Deprecated PUT route for SearchContentInRemoteRange. This endpoint exists only for backward compatibility with clients that used the PUT verb on this read-only route. It will be removed in a future major version..
 class SearchContentInRemoteRange_LegacyPutRequest : public HttpRequest {
 public:
     using ClassName = SearchContentInRemoteRange_LegacyPutRequest;
@@ -28,7 +28,9 @@ public:
         return request;
     }
 
+    /// Ignore the text case of the search. Default is true.
     SearchContentInRemoteRange_LegacyPutRequest& SetIgnoringCase(std::optional<bool> value) { _ignoringCase = std::move(value); return *this; }
+    /// The folder path where the workbook is stored.
     SearchContentInRemoteRange_LegacyPutRequest& SetFolder(std::string value) { _folder = std::move(value); return *this; }
     /// (Optional) The name of the storage if using custom cloud storage. Use default storage if omitted.
     SearchContentInRemoteRange_LegacyPutRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }

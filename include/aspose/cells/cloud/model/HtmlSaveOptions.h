@@ -10,7 +10,7 @@ namespace Aspose::Cells::Cloud {
 
 class ImageOrPrintOptions;
 
-/// HtmlSaveOptions
+/// HtmlSaveOptions Represents options of saving .html file.
 class HtmlSaveOptions : public SaveOptions {
 public:
     virtual ~HtmlSaveOptions() = default;

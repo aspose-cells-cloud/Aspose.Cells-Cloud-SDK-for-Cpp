@@ -2,7 +2,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// CalculateOperation (enumerators are server-defined).
+/// CalculateOperation Specifies the arithmetic operation to apply during a calculation. (enumerators are server-defined).
 enum class CalculateOperation {
 };
 

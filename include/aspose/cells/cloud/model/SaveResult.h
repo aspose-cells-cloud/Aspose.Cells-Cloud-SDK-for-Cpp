@@ -6,7 +6,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// SaveResult
+/// SaveResult Represents save result.
 class SaveResult {
 public:
     virtual ~SaveResult() = default;

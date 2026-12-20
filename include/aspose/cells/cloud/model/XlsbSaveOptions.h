@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// XlsbSaveOptions
+/// XlsbSaveOptions Represents the options of saving .xlsb file.
 class XlsbSaveOptions : public SaveOptions {
 public:
     virtual ~XlsbSaveOptions() = default;

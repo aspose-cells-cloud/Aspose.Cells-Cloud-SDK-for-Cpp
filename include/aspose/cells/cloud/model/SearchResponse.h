@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// SearchResponse
+/// SearchResponse Represents the response containing the results of a text search operation across a workbook.
 class SearchResponse : public CellsCloudResponse {
 public:
     virtual ~SearchResponse() = default;

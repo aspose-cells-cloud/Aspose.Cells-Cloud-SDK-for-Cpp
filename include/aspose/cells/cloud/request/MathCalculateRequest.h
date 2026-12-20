@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// MathCalculateRequest.
+/// MathCalculateRequest The Math Calculate API enables you to perform a variety of mathematical operations on a selected range of cells. You can add or subtract a specific number from all selected cells, as well as multiply or divide individual cells and entire columns. This API simplifies complex calculations and enhances data manipulation capabilities..
 class MathCalculateRequest : public HttpRequest {
 public:
     using ClassName = MathCalculateRequest;
@@ -39,7 +39,9 @@ public:
         return request;
     }
 
+    /// Specified worksheet.
     MathCalculateRequest& SetWorksheet(std::string value) { _worksheet = std::move(value); return *this; }
+    /// Specified range.
     MathCalculateRequest& SetRange(std::string value) { _range = std::move(value); return *this; }
     /// Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior.
     MathCalculateRequest& SetRegion(std::string value) { _region = std::move(value); return *this; }

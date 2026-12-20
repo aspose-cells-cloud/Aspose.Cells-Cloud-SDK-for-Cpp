@@ -6,7 +6,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// PdfSecurityOptions
+/// PdfSecurityOptions Options for encrypting and access permissions for a PDF document.            PDF/A does not allow security setting.
 class PdfSecurityOptions {
 public:
     virtual ~PdfSecurityOptions() = default;

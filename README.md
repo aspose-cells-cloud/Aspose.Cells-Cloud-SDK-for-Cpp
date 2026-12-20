@@ -1,4 +1,4 @@
-![](https://img.shields.io/badge/aspose.cells%20Cloud%20SDK-v26.10.5-green?style=for-the-badge&logo=cpp)[![Product Page](https://img.shields.io/badge/Product-0288d1?style=for-the-badge&logo=Google-Chrome&logoColor=white)](https://products.aspose.cloud/cells/cpp/) [![Documentation](https://img.shields.io/badge/Documentation-388e3c?style=for-the-badge&logo=Hugo&logoColor=white)](https://docs.aspose.cloud/cells/) [![API Ref](https://img.shields.io/badge/Reference-f39c12?style=for-the-badge&logo=html5&logoColor=white)](https://reference.aspose.cloud/cells/) [![Examples](https://img.shields.io/badge/Examples-1565c0?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-cpp/tree/master/examples) [![Blog](https://img.shields.io/badge/Blog-d32f2f?style=for-the-badge&logo=WordPress&logoColor=white)](https://blog.aspose.cloud/categories/aspose.cells-cloud-product-family/) [![Support](https://img.shields.io/badge/Support-7b1fa2?style=for-the-badge&logo=Discourse&logoColor=white)](https://forum.aspose.cloud/c/cells/7) [![License](https://img.shields.io/github/license/aspose-cells-cloud/Aspose.Cells-Cloud-SDK-for-CPP?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/aspose-cells-cloud/Aspose.Cells-Cloud-SDK-for-CPP/blob/master/LICENSE)
+![](https://img.shields.io/badge/aspose.cells%20Cloud%20SDK-v26.12.2-green?style=for-the-badge&logo=cpp)[![Product Page](https://img.shields.io/badge/Product-0288d1?style=for-the-badge&logo=Google-Chrome&logoColor=white)](https://products.aspose.cloud/cells/cpp/) [![Documentation](https://img.shields.io/badge/Documentation-388e3c?style=for-the-badge&logo=Hugo&logoColor=white)](https://docs.aspose.cloud/cells/) [![API Ref](https://img.shields.io/badge/Reference-f39c12?style=for-the-badge&logo=html5&logoColor=white)](https://reference.aspose.cloud/cells/) [![Examples](https://img.shields.io/badge/Examples-1565c0?style=for-the-badge&logo=Github&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-cpp/tree/master/examples) [![Blog](https://img.shields.io/badge/Blog-d32f2f?style=for-the-badge&logo=WordPress&logoColor=white)](https://blog.aspose.cloud/categories/aspose.cells-cloud-product-family/) [![Support](https://img.shields.io/badge/Support-7b1fa2?style=for-the-badge&logo=Discourse&logoColor=white)](https://forum.aspose.cloud/c/cells/7) [![License](https://img.shields.io/github/license/aspose-cells-cloud/Aspose.Cells-Cloud-SDK-for-CPP?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/aspose-cells-cloud/Aspose.Cells-Cloud-SDK-for-CPP/blob/master/LICENSE)
 
 [Aspose.Cells Cloud SDK for C++](https://products.aspose.cloud/cells/cpp/) is a cloud-native REST API that enables C++ developers to **create**, **read**, **edit**, **convert**, and **repair** spreadsheet files—including **Excel** (**XLS**, **XLSX**, **XLSB**, **XLSM**), **OpenDocument Spreadsheet (ODS)**, **CSV**, **TSV**, **JSON**, **HTML**, **PDF**, and **more—without requiring Microsoft Excel or Office to be installed**.
 
@@ -184,16 +184,13 @@ A complete runnable project—six cases against the live API, consuming the SDK 
 - Import/Export: Facilitates importing data from various sources into spreadsheets and exporting spreadsheet data to other formats.
 - Security Management: Offers a range of security features like data encryption, access control, and permission management to safeguard the security and integrity of spreadsheet data.
 
-## Feature & Enhancements in Version v26.10.5
+## Feature & Enhancements in Version v26.12.2
 
-| **Summary**                                                                                                  | **Category** |
-| :----------------------------------------------------------------------------------------------------------- | :----------- |
-| Refactor SearchController.cs: replace 7 remote read endpoints with [HttpGet] and remove deprecated forwarder | Improvement  |
-| Fix typo in CalculateController.cs: correct route 'aggergate' to 'aggregate'                                 | Bug          |
-| Fix operationName copy-paste errors in ManagementController.cs                                               | Bug          |
-| Mark StatisticalController.cs as obsolete                                                                    | Improvement  |
-| Security & Stability Fixes for Aspose.Cells Cloud API                                                        | Improvement  |
-| Add Exception Chain Support to CellsApiException and HttpWebException                                        | New Feature  |
+| **ID**           | **Summary**                                 | **Category** |
+| :--------------- | :------------------------------------------ | :----------- |
+| CELLSCLOUD-14369 | Improve Aspose.Cells Cloud                  | Improvement  |
+| CELLSCLOUD-14379 | Fix the spelling error in the web api path. | Bug          |
+| CELLSCLOUD-14395 | Convert spreadsheet to json exception.      | Bug          |
 
 ## Available SDKs
 

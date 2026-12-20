@@ -2,7 +2,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// DelimitersType (enumerators are server-defined).
+/// DelimitersType Specifies the delimiter character used to split text. (enumerators are server-defined).
 enum class DelimitersType {
 };
 

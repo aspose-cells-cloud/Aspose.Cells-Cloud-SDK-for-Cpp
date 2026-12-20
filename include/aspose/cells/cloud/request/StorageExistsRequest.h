@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// StorageExistsRequest.
+/// StorageExistsRequest Check if storage exists.
 class StorageExistsRequest : public HttpRequest {
 public:
     using ClassName = StorageExistsRequest;

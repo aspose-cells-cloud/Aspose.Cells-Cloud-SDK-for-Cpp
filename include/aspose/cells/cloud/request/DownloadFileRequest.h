@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// DownloadFileRequest.
+/// DownloadFileRequest Download file.
 class DownloadFileRequest : public HttpRequest {
 public:
     using ClassName = DownloadFileRequest;
@@ -22,7 +22,9 @@ public:
         return request;
     }
 
+    /// Storage name
     DownloadFileRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }
+    /// File version ID to download
     DownloadFileRequest& SetVersionId(std::string value) { _versionId = std::move(value); return *this; }
 
     HttpMethod GetMethod() const override { return HttpMethod::Get; }

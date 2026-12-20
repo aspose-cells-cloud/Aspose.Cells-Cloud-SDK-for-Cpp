@@ -7,7 +7,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// RemoveCharactersByPosition
+/// RemoveCharactersByPosition Specifies which characters to remove based on their position within the text.
 class RemoveCharactersByPosition {
 public:
     virtual ~RemoveCharactersByPosition() = default;

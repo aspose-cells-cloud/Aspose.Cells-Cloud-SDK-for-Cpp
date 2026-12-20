@@ -10,7 +10,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// DeleteFolderRequest.
+/// DeleteFolderRequest Delete folder.
 class DeleteFolderRequest : public HttpRequest {
 public:
     using ClassName = DeleteFolderRequest;
@@ -22,7 +22,9 @@ public:
         return request;
     }
 
+    /// Storage name
     DeleteFolderRequest& SetStorageName(std::string value) { _storageName = std::move(value); return *this; }
+    /// Enable to delete folders, subfolders and files
     DeleteFolderRequest& SetRecursive(std::optional<bool> value) { _recursive = std::move(value); return *this; }
 
     HttpMethod GetMethod() const override { return HttpMethod::Delete; }

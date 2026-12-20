@@ -8,7 +8,7 @@
 
 namespace Aspose::Cells::Cloud {
 
-/// PaginatedSaveOptions
+/// PaginatedSaveOptions Represents the options for pagination.
 class PaginatedSaveOptions : public SaveOptions {
 public:
     virtual ~PaginatedSaveOptions() = default;
