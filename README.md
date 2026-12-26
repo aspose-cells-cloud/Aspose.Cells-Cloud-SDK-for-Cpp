@@ -27,10 +27,10 @@ Create an account at [Aspose for Cloud](https://dashboard.aspose.cloud/#/apps) a
 **NuGet (native package for MSVC/vcxproj)**
 
 ```cmd
-nuget install Aspose.Cells.Cloud.Cpp -Version 26.9.0 -OutputDirectory packages
+nuget install Aspose.Cells-Cloud.Cpp -Version 26.12.2 -OutputDirectory packages
 ```
 
-The package ships the static library (`lib/<rid>/<config>/asposecellscloud.lib`), the public headers, the vendored `nlohmann/json`, and MSBuild `.props`/`.targets` files—a vcxproj project picks up the include paths and link inputs automatically, resolving the right RID at build time.
+The package ships the static libraries (`lib/<rid>/<config>/asposecellscloud.lib` on Windows, `libasposecellscloud.a` on Linux), the Windows DLL (`bin/win-x64/Release/asposecellscloud_dll.dll`) with its import library and runtime dependencies, the public headers, the vendored `nlohmann/json`, and MSBuild `.props`/`.targets` files—a vcxproj project picks up the include paths and link inputs automatically, resolving the right RID at build time.
 
 **CMake (Windows / Linux)**
 
@@ -62,7 +62,10 @@ Requirements: a C++17 compiler and CMake 3.15 or newer. **libcurl** is the only 
 Add the code below to your `main.cpp`. Credentials are read from the environment, following the same variable names as every other Aspose.Cells Cloud SDK.
 
 ```cpp
+#include <cstdlib>
+#include <iostream>
 #include <memory>
+#include <string>
 
 #include "aspose/cells/cloud/AsposeCellsCloudClient.h"
 #include "aspose/cells/cloud/Configuration.h"
@@ -73,9 +76,21 @@ Add the code below to your `main.cpp`. Credentials are read from the environment
 using namespace Aspose::Cells::Cloud;
 
 int main() {
+    const char* clientId = std::getenv("CellsCloudClientId");
+    const char* clientSecret = std::getenv("CellsCloudClientSecret");
+    if (clientId == nullptr || clientSecret == nullptr ||
+        *clientId == '\0' || *clientSecret == '\0') {
+        std::cerr << "Set CellsCloudClientId and CellsCloudClientSecret.\n";
+        return 1;
+    }
+
     Configuration configuration;
-    configuration.SetClientId("your-client-id")
-                 .SetClientSecret("your-client-secret");
+    configuration.SetClientId(clientId).SetClientSecret(clientSecret);
+
+    const char* baseUrl = std::getenv("CellsCloudApiBaseUrl");  // optional
+    if (baseUrl != nullptr && *baseUrl != '\0') {
+        configuration.SetBaseUrl(baseUrl);
+    }
 
     // The transport is injectable: swap CurlHttpClient for your own
     // IHttpClient implementation (mTLS, tracing, a test stub).
@@ -107,6 +122,8 @@ cmake --build build --config Release
 Every operation also has a typed request object, for the cases the feature layer does not cover:
 
 ```cpp
+#include "aspose/cells/cloud/HttpResponse.h"
+#include "aspose/cells/cloud/model/WorkbookResponse.h"
 #include "aspose/cells/cloud/request/PostClearContentsRequest.h"
 
 auto request = PostClearContentsRequest::Create("Book1.xlsx", "Sheet1");
@@ -196,7 +213,7 @@ A complete runnable project—six cases against the live API, consuming the SDK 
 
 The Aspose.Cells Cloud SDK is available in multiple popular programming languages, enabling developers to integrate spreadsheet processing capabilities across various development environments.
 
-[![C++](https://img.shields.io/badge/C%2B%2B-00599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-cpp) [![C++](https://img.shields.io/badge/NuGet-Aspose.Cells.Cloud.Cpp-%23004880?logo=nuget&style=for-the-badge)](https://www.nuget.org/packages/Aspose.Cells.Cloud.Cpp)
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-cpp) [![C++](https://img.shields.io/badge/NuGet-Aspose.Cells.Cloud.Cpp-%23004880?logo=nuget&style=for-the-badge)](https://www.nuget.org/packages/Aspose.Cells-Cloud.Cpp)
 
 [![Go](https://img.shields.io/badge/Go-00ADD8.svg?style=for-the-badge&logo=go&logoColor=white)](https://github.com/aspose-cells-cloud/aspose-cells-cloud-go) [![Go](https://img.shields.io/badge/Go-asposecellscloud-%2300ADD8?logo=go&style=for-the-badge)](https://pkg.go.dev/github.com/aspose-cells-cloud/aspose-cells-cloud-go/v26)
 

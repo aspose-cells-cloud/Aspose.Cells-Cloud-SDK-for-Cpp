@@ -36,7 +36,9 @@ out/*
 .idea/*
 
 build/*
+build.nuget/
 build2/*
+artifacts/
 install/*
 CppBuild-cppcheck-build-dir/*
 *.cppcheck
@@ -57,7 +59,9 @@ test-reports/
 docs/
 tests/
 integrationtests/
-nuget/
-pack.py
+# Packaging tooling (pack.py + nuget/) is committed so the GitHub Actions publish
+# workflow can build the NuGet package; only generated/binary bits stay ignored.
+nuget/build/
+nuget/nuget.exe
 run_integration_tests.ps1
 scripts/
